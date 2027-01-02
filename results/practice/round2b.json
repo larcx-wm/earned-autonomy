@@ -1,0 +1,594 @@
+{
+ "robots at sites": 327,
+ "harmful changes": 122,
+ "k and h": {
+  "does the robot see the object at the goal?": [
+   0.25,
+   2.97698974609375
+  ],
+  "the simple record": [
+   -0.25,
+   4.43267822265625
+  ],
+  "the prediction record": [
+   -0.25,
+   5.03692626953125
+  ],
+  "everything": [
+   -0.25,
+   4.48760986328125
+  ],
+  "the simple record and the formula": [
+   -0.25,
+   4.13970947265625
+  ]
+ },
+ "does the robot see the object at the goal?": {
+  "unwatched failures until the alarm": [
+   3.1065573770491803,
+   2.571428571428572,
+   3.8672566371681394
+  ],
+  "against the simple record, %": [
+   74.65437788018431,
+   43.317398520401866,
+   117.09990602458592
+  ],
+  "against the prediction record, %": [
+   23.452768729641683,
+   -1.3298107559557166,
+   51.76133756939028
+  ],
+  "against everything, %": [
+   77.10280373831777,
+   41.58056295609879,
+   121.827702899819
+  ],
+  "against the simple record and the formula, %": [
+   81.3397129186603,
+   48.132731608950195,
+   126.80412371134011
+  ],
+  "jobs until the alarm, middle": 5.0,
+  "never noticed, %": 0.819672131147541,
+  "false alarms in 1,000 quiet jobs": 1.9946205687690772,
+  "by change": {
+   "slippery floor": [
+    3.9000000953674316,
+    10
+   ],
+   "sticky floor": [
+    3.133333444595337,
+    15
+   ],
+   "camera bumped": [
+    2.8333332538604736,
+    24
+   ],
+   "hand bent": [
+    3.6363637447357178,
+    33
+   ],
+   "other light": [
+    2.238095283508301,
+    21
+   ],
+   "other products": [
+    3.0526316165924072,
+    19
+   ]
+  },
+  "alarms after a harmless change, %": {
+   "nothing": [
+    20.0,
+    40
+   ],
+   "slippery floor": [
+    16.0,
+    25
+   ],
+   "sticky floor": [
+    10.714285714285714,
+    28
+   ],
+   "camera bumped": [
+    25.0,
+    12
+   ],
+   "hand bent": [
+    50.0,
+    6
+   ],
+   "other light": [
+    44.44444444444444,
+    18
+   ],
+   "other products": [
+    16.666666666666664,
+    12
+   ]
+  }
+ },
+ "the simple record": {
+  "unwatched failures until the alarm": [
+   1.778688524590164,
+   1.5409725299069563,
+   2.0483870967741935
+  ],
+  "against does the robot see the object at the goal?, %": [
+   -42.74406332453825,
+   -53.93825727169386,
+   -30.22480096978869
+  ],
+  "against the prediction record, %": [
+   -29.31596091205212,
+   -41.44978888508499,
+   -15.44707599585648
+  ],
+  "against everything, %": [
+   1.4018691588785215,
+   -11.013215859030833,
+   15.263157894736823
+  ],
+  "against the simple record and the formula, %": [
+   3.8277511961722466,
+   -0.8231302928272587,
+   8.585858585858585
+  ],
+  "jobs until the alarm, middle": 3.0,
+  "never noticed, %": 0.0,
+  "false alarms in 1,000 quiet jobs": 1.9807411019015113,
+  "by change": {
+   "slippery floor": [
+    3.4000000953674316,
+    10
+   ],
+   "sticky floor": [
+    2.4666666984558105,
+    15
+   ],
+   "camera bumped": [
+    1.5833333730697632,
+    24
+   ],
+   "hand bent": [
+    1.5151515007019043,
+    33
+   ],
+   "other light": [
+    1.0952380895614624,
+    21
+   ],
+   "other products": [
+    1.8421052694320679,
+    19
+   ]
+  },
+  "alarms after a harmless change, %": {
+   "nothing": [
+    17.5,
+    40
+   ],
+   "slippery floor": [
+    28.000000000000004,
+    25
+   ],
+   "sticky floor": [
+    28.57142857142857,
+    28
+   ],
+   "camera bumped": [
+    83.33333333333334,
+    12
+   ],
+   "hand bent": [
+    66.66666666666666,
+    6
+   ],
+   "other light": [
+    72.22222222222221,
+    18
+   ],
+   "other products": [
+    50.0,
+    12
+   ]
+  }
+ },
+ "the prediction record": {
+  "unwatched failures until the alarm": [
+   2.516393442622951,
+   2.1240861766536536,
+   2.979822261072262
+  ],
+  "against does the robot see the object at the goal?, %": [
+   -18.99736147757255,
+   -34.10706461667149,
+   1.3477333892559038
+  ],
+  "against the simple record, %": [
+   41.474654377880185,
+   18.26912100456619,
+   70.79357767615318
+  ],
+  "against everything, %": [
+   43.45794392523366,
+   18.867537890504128,
+   75.44177185044057
+  ],
+  "against the simple record and the formula, %": [
+   46.88995215311007,
+   21.777688172043,
+   78.64669257614204
+  ],
+  "jobs until the alarm, middle": 4.0,
+  "never noticed, %": 0.819672131147541,
+  "false alarms in 1,000 quiet jobs": 1.986734725066479,
+  "by change": {
+   "slippery floor": [
+    2.799999952316284,
+    10
+   ],
+   "sticky floor": [
+    2.3333332538604736,
+    15
+   ],
+   "camera bumped": [
+    2.9166667461395264,
+    24
+   ],
+   "hand bent": [
+    1.9696969985961914,
+    33
+   ],
+   "other light": [
+    2.761904716491699,
+    21
+   ],
+   "other products": [
+    2.6842105388641357,
+    19
+   ]
+  },
+  "alarms after a harmless change, %": {
+   "nothing": [
+    35.0,
+    40
+   ],
+   "slippery floor": [
+    56.00000000000001,
+    25
+   ],
+   "sticky floor": [
+    42.857142857142854,
+    28
+   ],
+   "camera bumped": [
+    66.66666666666666,
+    12
+   ],
+   "hand bent": [
+    66.66666666666666,
+    6
+   ],
+   "other light": [
+    38.88888888888889,
+    18
+   ],
+   "other products": [
+    50.0,
+    12
+   ]
+  }
+ },
+ "everything": {
+  "unwatched failures until the alarm": [
+   1.7540983606557377,
+   1.4615384615384621,
+   2.114761352096328
+  ],
+  "against does the robot see the object at the goal?, %": [
+   -43.535620052770454,
+   -54.91996774996738,
+   -29.368835721991108
+  ],
+  "against the simple record, %": [
+   -1.382488479262678,
+   -13.242009132420085,
+   12.376237623762364
+  ],
+  "against the prediction record, %": [
+   -30.293159609120536,
+   -43.00103092783507,
+   -15.872742200328377
+  ],
+  "against the simple record and the formula, %": [
+   2.392344497607657,
+   -10.42475617120167,
+   17.021568856675213
+  ],
+  "jobs until the alarm, middle": 3.0,
+  "never noticed, %": 0.0,
+  "false alarms in 1,000 quiet jobs": 1.9888015176085425,
+  "by change": {
+   "slippery floor": [
+    3.799999952316284,
+    10
+   ],
+   "sticky floor": [
+    2.133333444595337,
+    15
+   ],
+   "camera bumped": [
+    1.4583333730697632,
+    24
+   ],
+   "hand bent": [
+    1.6060606241226196,
+    33
+   ],
+   "other light": [
+    1.0952380895614624,
+    21
+   ],
+   "other products": [
+    1.736842155456543,
+    19
+   ]
+  },
+  "alarms after a harmless change, %": {
+   "nothing": [
+    22.5,
+    40
+   ],
+   "slippery floor": [
+    40.0,
+    25
+   ],
+   "sticky floor": [
+    42.857142857142854,
+    28
+   ],
+   "camera bumped": [
+    91.66666666666666,
+    12
+   ],
+   "hand bent": [
+    66.66666666666666,
+    6
+   ],
+   "other light": [
+    50.0,
+    18
+   ],
+   "other products": [
+    58.333333333333336,
+    12
+   ]
+  }
+ },
+ "the simple record and the formula": {
+  "unwatched failures until the alarm": [
+   1.7131147540983607,
+   1.4687100821167887,
+   1.9910734039190898
+  ],
+  "against does the robot see the object at the goal?, %": [
+   -44.854881266490764,
+   -55.909090909090885,
+   -32.492975108024254
+  ],
+  "against the simple record, %": [
+   -3.686635944700467,
+   -7.906976744186045,
+   0.8299619640387234
+  ],
+  "against the prediction record, %": [
+   -31.92182410423453,
+   -44.023592797508584,
+   -17.88315125441098
+  ],
+  "against everything, %": [
+   -2.336448598130836,
+   -14.545667947076382,
+   11.637988049625982
+  ],
+  "jobs until the alarm, middle": 3.0,
+  "never noticed, %": 0.0,
+  "false alarms in 1,000 quiet jobs": 1.9938038710469006,
+  "by change": {
+   "slippery floor": [
+    3.9000000953674316,
+    10
+   ],
+   "sticky floor": [
+    2.4000000953674316,
+    15
+   ],
+   "camera bumped": [
+    1.4583333730697632,
+    24
+   ],
+   "hand bent": [
+    1.3636363744735718,
+    33
+   ],
+   "other light": [
+    1.0952380895614624,
+    21
+   ],
+   "other products": [
+    1.6315789222717285,
+    19
+   ]
+  },
+  "alarms after a harmless change, %": {
+   "nothing": [
+    17.5,
+    40
+   ],
+   "slippery floor": [
+    28.000000000000004,
+    25
+   ],
+   "sticky floor": [
+    32.142857142857146,
+    28
+   ],
+   "camera bumped": [
+    91.66666666666666,
+    12
+   ],
+   "hand bent": [
+    66.66666666666666,
+    6
+   ],
+   "other light": [
+    72.22222222222221,
+    18
+   ],
+   "other products": [
+    50.0,
+    12
+   ]
+  }
+ },
+ "at the same false alarms on these sites": {
+  "does the robot see the object at the goal?": {
+   "unwatched failures until the alarm": [
+    3.1065573770491803,
+    2.571428571428572,
+    3.8672566371681394
+   ],
+   "against the simple record, %": [
+    74.65437788018431,
+    43.317398520401866,
+    117.09990602458592
+   ],
+   "against the prediction record, %": [
+    23.452768729641683,
+    -1.3298107559557166,
+    51.76133756939028
+   ],
+   "against everything, %": [
+    77.10280373831777,
+    41.58056295609879,
+    121.827702899819
+   ],
+   "against the simple record and the formula, %": [
+    81.3397129186603,
+    48.132731608950195,
+    126.80412371134011
+   ]
+  },
+  "the simple record": {
+   "unwatched failures until the alarm": [
+    1.778688524590164,
+    1.5409725299069563,
+    2.0483870967741935
+   ],
+   "against does the robot see the object at the goal?, %": [
+    -42.74406332453825,
+    -53.93825727169386,
+    -30.22480096978869
+   ],
+   "against the prediction record, %": [
+    -29.31596091205212,
+    -41.44978888508499,
+    -15.44707599585648
+   ],
+   "against everything, %": [
+    1.4018691588785215,
+    -11.013215859030833,
+    15.263157894736823
+   ],
+   "against the simple record and the formula, %": [
+    3.8277511961722466,
+    -0.8231302928272587,
+    8.585858585858585
+   ]
+  },
+  "the prediction record": {
+   "unwatched failures until the alarm": [
+    2.516393442622951,
+    2.1240861766536536,
+    2.979822261072262
+   ],
+   "against does the robot see the object at the goal?, %": [
+    -18.99736147757255,
+    -34.10706461667149,
+    1.3477333892559038
+   ],
+   "against the simple record, %": [
+    41.474654377880185,
+    18.26912100456619,
+    70.79357767615318
+   ],
+   "against everything, %": [
+    43.45794392523366,
+    18.867537890504128,
+    75.44177185044057
+   ],
+   "against the simple record and the formula, %": [
+    46.88995215311007,
+    21.777688172043,
+    78.64669257614204
+   ]
+  },
+  "everything": {
+   "unwatched failures until the alarm": [
+    1.7540983606557377,
+    1.4615384615384621,
+    2.114761352096328
+   ],
+   "against does the robot see the object at the goal?, %": [
+    -43.535620052770454,
+    -54.91996774996738,
+    -29.368835721991108
+   ],
+   "against the simple record, %": [
+    -1.382488479262678,
+    -13.242009132420085,
+    12.376237623762364
+   ],
+   "against the prediction record, %": [
+    -30.293159609120536,
+    -43.00103092783507,
+    -15.872742200328377
+   ],
+   "against the simple record and the formula, %": [
+    2.392344497607657,
+    -10.42475617120167,
+    17.021568856675213
+   ]
+  },
+  "the simple record and the formula": {
+   "unwatched failures until the alarm": [
+    1.7131147540983607,
+    1.4687100821167887,
+    1.9910734039190898
+   ],
+   "against does the robot see the object at the goal?, %": [
+    -44.854881266490764,
+    -55.909090909090885,
+    -32.492975108024254
+   ],
+   "against the simple record, %": [
+    -3.686635944700467,
+    -7.906976744186045,
+    0.8299619640387234
+   ],
+   "against the prediction record, %": [
+    -31.92182410423453,
+    -44.023592797508584,
+    -17.88315125441098
+   ],
+   "against everything, %": [
+    -2.336448598130836,
+    -14.545667947076382,
+    11.637988049625982
+   ]
+  }
+ },
+ "never call, unwatched failures": 63.655738830566406
+}
