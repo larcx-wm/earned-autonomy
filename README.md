@@ -4,8 +4,8 @@ Let a robot act alone only in tasks and places where its world model's past pred
 
 | | |
 |---|---|
-| Status | Not started |
-| Has anyone done it? | Only in papers |
+| Status | Searched again on 2 January 2027, the plan is being written |
+| Has anyone done it? | Only in parts. We found nobody who compared it with counting successes at the same number of watched runs |
 | Score after checking | 2 out of 5 |
 | How it could be tested | Small simulated test on the MacBook (first guess) |
 

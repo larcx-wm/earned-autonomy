@@ -1,5 +1,52 @@
 # What was found: Earned autonomy
 
+## Update, 2 January 2027: searched again before the test
+
+Six AI agents searched and a seventh tried to prove them wrong. arxiv.org, patent sites and most publishers can't be opened from here. So papers were read as text copies on huggingface.co, as project pages or code, or only as search summaries. The last column says which. Check a source before you quote it.
+
+**Has anyone done it? Only in parts.** We found no study that gives two records the same number of watched runs per task and place, and then asks which one tells better where a robot may work alone: how often the world model's predictions came true, or how often the job was done. About 20 searches looked for one. That is not proof that nobody has done it.
+
+**What is not new**
+- **A record per place that decides "alone or with a person".** Oxford did it in 2016 for a car and its pedestrian detector.
+- **Counting trouble per road segment and widening the area when the count is low enough.** That is in self-driving patents filed in 2019.
+- **Leaving automatic mode when predictions miss.** Insulin pump patents describe it: the pump can hand back to the person when forecast and sensor differ too much.
+- **A standing record of a world model's hits by condition and region.** DreamLedger (August 2026) has one. But it tells the planner which predictions to use, not the person when to leave.
+
+| Work | What it did | What it leaves open | How it was read |
+|---|---|---|---|
+| [DreamLedger](https://arxiv.org/abs/2608.23863) (2026) | Logs each world-model prediction, checks it later, keeps credit per condition, region and look-ahead. It also tried plain counting of correct predictions. With 3 to 10 warm-up episodes counting refused far more often (63-67 against 47-48 per episode) | Steers the planner, not the person. Doesn't count finished tasks | Search summary of version 4 |
+| [Fit for Purpose?](https://ori.ox.ac.uk/media/5704/2016iser_gurau.pdf) and [Learn from Experience](https://journals.sagepub.com/doi/abs/10.1177/0278364917730603) (2016, 2018) | Keeps a record per place, then drives alone or hands over to a person. 60 km of city driving. Adding how the place looks gave fewer wrong decisions | A pedestrian detector, not a world model | Search summary |
+| [CPIP](https://arxiv.org/abs/2109.13974) (2022) | A learned error signal beat counting failures per map edge: over 80% fewer navigation failures | Chooses routes, not supervision. Unclear how careful the counting rival was | Search summary |
+| [Competence-aware systems](https://arxiv.org/abs/2003.07745) (2020) | A robot learns from human feedback how much it may do alone in each situation | No learned world model, no prediction record | Search summary |
+| [ET-GOA](https://www.frontiersin.org/articles/10.3389/frobt.2023.1294533) (2024) | Scores how unexpected things are for the robot's own model, then judges its chances again and tells a person | Moment by moment, no lasting record per place | Search summary |
+| [Meta-assessment](https://ieeexplore.ieee.org/document/10255126/) (2023) | A second check predicts whether the robot's own success forecast is right | No permission per place, no test against counting seen | Search summary |
+| [Sirius-Fleet](https://arxiv.org/abs/2410.22689) (2024) | A visual world model decides when a robot calls a person, and calls less as the robots improve | Moment by moment, no standing permission | Search summary |
+| [Insulin pump patents](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10130767) | The pump can leave automatic mode when forecast and sensor differ too much | Not a robot, no lasting record | Search summary |
+| [Self-driving patents](https://patents.google.com/patent/US11953333B2/en) (filed 2019) | Count expected bad events per mile for each road segment. A region that is good enough joins the allowed area | Counting, no world model. No test result seen | Search summary |
+| [ARC (Wybe)](https://arxiv.org/abs/2609.12932) (2026) | Proposes 400 watched hours and at most 0.25 interventions per 100 hours, per task and site | A proposal without a test. One intervention in 400 hours only proves fewer than 1.19 per 100 hours (our arithmetic) | Notes of 28 December |
+| [TwinTrial](https://huggingface.co/papers/2612.26425) (2026) | Set world-model verdicts beside 419 real robot runs. One model ranked the programs perfectly and still got 46% of the verdicts wrong | One place. No record per place | Parts of the text |
+| [LeWorldModel re-run](https://huggingface.co/papers/2608.10145) (2026) | Better one-step prediction went with success on near goals (78, 84, 94%), but not on far goals (54, 12, 20%) | Three model versions in one simulated world | Parts of the text |
+| [PhAIL](https://huggingface.co/papers/2612.16633) (2026) | Counting that shares knowledge between programs, tasks and set-ups, on 3,788 real runs. Sharing cut the error from 3.71 to 3.35 points in simulation | One lab, no world model, no permission | Parts of the text |
+
+**What statistics says** (our arithmetic)
+- **Counting one place alone is slow.** 20 good runs in a row prove only 86% success (95% sure). A claim of 95% needs 59 in a row. A robot that is right 90% of the time passes "20 in a row" 12% of the time at the first try.
+- **Counting that shares knowledge between places is much faster.** If places like this one usually reach 95%, then 20 good runs make 90% success about 97% likely.
+- **A measured miss says more than pass or fail.** If misses follow a smooth curve, one measured run is worth about two counted ones. If failures are sudden slips, it isn't worth more.
+- **So expect little from 20 watched runs on.** A gain is most likely with few watched runs, for a new task in a known place, and when a place changes.
+
+**The trap.** If a robot plans with its world model, the last prediction error is nearly the same as the distance by which it missed the goal. Then a ruler does the same job as a world model. A fair test needs the measured miss as a rival, and also a robot that doesn't plan with the model.
+
+**Real recordings that fit**
+- [UIUC Scooping](https://huggingface.co/datasets/pthangeda/scooping-dataset) (CC-BY-4.0): a real arm made 6,700 scoops in 67 trays of sand, gravel and other ground, with a depth picture before and the measured amount after. Trays can stand for places.
+- [RoboArena](https://huggingface.co/datasets/RoboArena/DataDump_07-17-2026) (MIT) has about 17 sites, but only about 11% of its runs succeed. So no place would earn permission.
+- [TwinTrial](https://huggingface.co/datasets/Robbyant-Research/TwinTrial-Franka419) (CC-BY-4.0) has world-model verdicts beside real runs, but only 21 pairs of task and program, all in one place.
+
+**Corrections to what stands below**
+- DreamLedger is near, not the same.
+- "Only in papers" is too narrow: parts of the idea are in patents for cars and insulin pumps.
+
+## First search, 28 December 2026
+
 From the sweep on 28 December 2026. AI agents did the searching, and nobody was interviewed. Check a source before you quote it.
 
 **Score:** 2 out of 5. **Has anyone done it?** Only in papers.
